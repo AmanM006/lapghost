@@ -321,7 +321,7 @@ export default function LapGhostRedesign() {
               LAUNCH SIMULATOR <ArrowUpRight size={14} />
             </a>
             <a
-              href="#dna"
+              href="#dna-analysis"
               className="bg-transparent border border-[#1c1c24] hover:border-white text-white text-[11px] font-bold tracking-widest px-6 py-3.5 transition-all duration-150 uppercase font-display"
             >
               DNA PROFILE INDEX
@@ -346,7 +346,7 @@ export default function LapGhostRedesign() {
           <div className="border-t border-[#1c1c24] pt-6 mt-6 space-y-4 font-mono text-xs">
             <div className="flex justify-between items-center">
               <span className="text-[#88889a]">Track Model:</span>
-              <span className="font-bold">Monaco GP GP</span>
+              <span className="font-bold">Monaco GP</span>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-[#88889a]">Telemetry Frequency:</span>
@@ -894,7 +894,7 @@ export default function LapGhostRedesign() {
         </div>
         <div>
           <a
-            href="https://github.com"
+            href="https://github.com/AmanM006/lapghost"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1 text-zinc-400 hover:text-white transition-colors duration-150 font-display font-bold uppercase tracking-wider text-[10px]"
