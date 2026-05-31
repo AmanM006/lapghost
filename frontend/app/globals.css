@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:        #050508;
+  --surface:   #0d0d12;
+  --surface-2: #14141c;
+  --border:    #1c1c24;
+  --red:       #e8002d;
+  --cyan:      #00c8ff;
+  --orange:    #ff6600;
+  --text:      #ffffff;
+  --muted:     #88889a;
+  --green:     #00d68f;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #222230; }
+::-webkit-scrollbar-thumb:hover { background: var(--red); }
+
+/* Range sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 2px;
+  background: #222230;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 0%;
+  background: var(--red);
+  cursor: pointer;
+}
+
+/* Custom UI Utilities */
+.font-display {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
